@@ -1,0 +1,8 @@
+# Logs and backups - never commit device data
+*.log
+*.csv
+*.lnk
+
+Thumbs.db
+.DS_Store
+.vscode/
